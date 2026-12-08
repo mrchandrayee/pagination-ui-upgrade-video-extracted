@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#edf1f8">
+  <title>Pagination UI Upgrade | HTML CSS JS</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">HTML | CSS | JS</p>
+      <h1>PAGINATION UI UPGRADE</h1>
+      <p class="subtitle">A clean basic pager and a fully interactive premium pagination component.</p>
+    </header>
+
+    <section class="demo-section basic-section" aria-labelledby="basicTitle">
+      <div class="section-heading">
+        <span class="section-kicker">01 / SIMPLE</span>
+        <h2 id="basicTitle">BASIC PAGINATION</h2>
+      </div>
+      <nav class="basic-pagination" aria-label="Basic pagination">
+        <button class="basic-arrow" data-basic-step="-1" aria-label="Previous page">‹</button>
+        <button class="basic-page active" data-basic-page="1" aria-current="page">1</button>
+        <button class="basic-page" data-basic-page="2">2</button>
+        <button class="basic-page" data-basic-page="3">3</button>
+        <button class="basic-page" data-basic-page="4">4</button>
+        <button class="basic-page" data-basic-page="5">5</button>
+        <button class="basic-arrow" data-basic-step="1" aria-label="Next page">›</button>
+      </nav>
+      <p class="page-feedback" id="basicFeedback" aria-live="polite">Showing page 1 of 5</p>
+    </section>
+
+    <div class="upgrade-callout" aria-hidden="true"><span>☝️</span><strong>UPGRADE TO THIS</strong><span>👇</span></div>
+
+    <section class="demo-section premium-section" aria-labelledby="premiumTitle">
+      <div class="section-heading">
+        <span class="section-kicker">02 / ADVANCED</span>
+        <h2 id="premiumTitle">PREMIUM PAGINATION</h2>
+      </div>
+      <div class="premium-pagination" role="navigation" aria-label="Premium pagination">
+        <button class="premium-arrow" id="prevPage" aria-label="Previous page">‹</button>
+        <div class="page-list" id="pageList"></div>
+        <button class="premium-arrow" id="nextPage" aria-label="Next page">›</button>
+        <label class="page-size-wrap">
+          <select id="pageSize" aria-label="Items per page">
+            <option value="10">10 / page</option>
+            <option value="20">20 / page</option>
+            <option value="50">50 / page</option>
+            <option value="100">100 / page</option>
+          </select>
+        </label>
+        <form class="goto-form" id="gotoForm">
+          <label for="gotoInput">Go to</label>
+          <input id="gotoInput" type="number" min="1" value="1" aria-label="Go to page">
+        </form>
+        <span class="page-word">Page</span>
+      </div>
+      <div class="premium-status">
+        <span id="rangeText">Showing 1–10 of 100 items</span>
+        <span id="currentText">Page 1 of 10</span>
+      </div>
+    </section>
+
+    <section class="data-preview" aria-label="Paginated sample data">
+      <div class="data-heading">
+        <div><span class="section-kicker">LIVE INTERACTION</span><h2>Sample records</h2></div>
+        <span class="record-count" id="recordCount">10 records</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Item</th><th>Category</th><th>Status</th></tr></thead>
+          <tbody id="recordRows"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>BUILT WITH VANILLA HTML · CSS · JAVASCRIPT</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
